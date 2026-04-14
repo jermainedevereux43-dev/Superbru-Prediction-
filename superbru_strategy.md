@@ -14,10 +14,11 @@ To climb to the top of your leaderboard, you need to understand the Superbru sco
 *   **Avoid "Boring" 2-1s:** While 2-1 is a common scoreline, if everyone in your pool tips 2-1, you won't gain ground. Try 3-1 or 2-0 to target "Exact" points that others might miss.
 *   **Differential Draws:** Predicting a draw in a high-profile game (like Chelsea vs Man United) can be a massive point-earner if most people are picking a winner.
 
-### If you are NEAR THE TOP:
-*   **Consistency is Key:** Focus on securing the "Result" point (1pt). Don't try to be too clever.
-*   **The "Safe" Scorelines:** 2-0, 2-1, and 1-0 are the most common results in the Premier League. Sticking to these increases your chances of getting at least "Close" points (1.5pts).
-*   **Watch the Odds:** If a team is a heavy favorite (like Man City at home), don't bet against them just to be different.
+### If you are NEAR THE TOP (Currently 3rd, 5.5 pts off lead):
+*   **Balanced Aggression:** While consistency is key, a 5.5-point gap requires hitting at least one or two "Exact" (3pt) scores that the leaders miss.
+*   **Target the "Close" Point (1.5pts):** Secure your position by sticking to common scorelines like 2-1 or 2-0 for favorites (e.g., Man City, Liverpool).
+*   **Strategic Differentials:** Look for one match where you slightly disagree with the "Safe" consensus to gain ground. For example, if you think Man Utd might struggle at Bournemouth, a 1-1 draw could be a great differential.
+*   **Watch the Leader's Tendencies:** If King Roy (1st) consistently picks favorites, you might need to pick a high-scoring win (e.g., 3-1 instead of 2-1) to potentially snag an "Exact" point.
 
 ## 3. The "Close" Point Secret
 The Superbru "Close" formula generally rewards being one goal away from the actual score while getting the result right.

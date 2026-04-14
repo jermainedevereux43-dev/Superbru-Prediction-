@@ -2,54 +2,42 @@
 
 ## Round 33 Fixtures and Predictions
 
-### 1. Brentford vs Fulham
+### 1. Newcastle vs Tottenham Hotspur
 *   **Prediction:** 2-1
-*   **Reasoning:** Brentford (7th) have been very solid at the Gtech Community Stadium. Fulham (12th) are safe but have lacked consistency away from home. Expect a narrow home win.
+*   **Reasoning:** Newcastle (5th) are fighting for a Champions League spot and are formidable at St. James' Park. Spurs (14th) have struggled for consistency this season.
 
-### 2. Leeds United vs Wolves
+### 2. Brentford vs Sheffield United
 *   **Prediction:** 2-0
-*   **Reasoning:** Leeds (15th) are coming off a massive 2-1 win at Old Trafford. Wolves (20th) are bottom of the table and haven't won in weeks. Elland Road will be rocking.
+*   **Reasoning:** Brentford (13th) are safe but will want to finish strong. Sheffield United (20th) are bottom and look set for relegation.
 
-### 3. Newcastle vs Bournemouth
+### 3. Burnley vs Brighton
 *   **Prediction:** 1-2
-*   **Reasoning:** Bournemouth (11th) are the league's "giant killers" right now after beating Arsenal 2-1 in Round 32. Newcastle (14th) are struggling for goals and defensive stability.
+*   **Reasoning:** Burnley (18th) are fighting for survival, but Brighton's (9th) attacking quality should be too much for them.
 
-### 4. Tottenham vs Brighton
-*   **Prediction:** 0-2
-*   **Reasoning:** Spurs (18th) are in a genuine crisis and the pressure is immense. Brighton (9th) play without fear and recently beat Liverpool. They should exploit Tottenham's fragile confidence.
+### 4. Manchester City vs Luton Town
+*   **Prediction:** 4-0
+*   **Reasoning:** A top-vs-bottom clash. City (1st) are chasing the title and will want to improve their goal difference against Luton (19th).
 
-### 5. Chelsea vs Man United
+### 5. Nottingham Forest vs Wolves
 *   **Prediction:** 1-1
-*   **Reasoning:** A battle for European spots. Chelsea (6th) were humbled by City last week, while United (3rd) lost to Leeds. Both teams are unpredictable, making a draw the most likely outcome.
+*   **Reasoning:** Forest (16th) are desperate for points to avoid the drop. Wolves (10th) are solid mid-table. A cagey draw is likely.
 
-### 6. Aston Villa vs Sunderland
-*   **Prediction:** 2-0
-*   **Reasoning:** Villa (4th) are desperate to hold onto their Champions League spot. They are strong at home and should have too much quality for a mid-table Sunderland side.
-
-### 7. Everton vs Liverpool
-*   **Prediction:** 1-1 (The Merseyside Derby)
-*   **Reasoning:** Form often goes out the window in the derby. Everton (8th) are having a good season and will love nothing more than denting Liverpool's (5th) Top 4 hopes.
-
-### 8. Nottingham Forest vs Burnley
-*   **Prediction:** 2-0
-*   **Reasoning:** Forest (16th) gained huge momentum by beating Spurs 3-0 away. Burnley (19th) are struggling for survival. A win here effectively secures Forest's safety.
-
-### 9. Man City vs Arsenal (The Title Decider)
-*   **Prediction:** 3-1
-*   **Reasoning:** The game of the season. Manchester City (2nd) have the experience and the momentum after a clinical win over Chelsea. Arsenal (1st) looked nervous in their loss to Bournemouth. City usually prevail in these high-stakes home games.
-
-### 10. Crystal Palace vs West Ham
-*   **Prediction:** 1-0
-*   **Reasoning:** A cagey London derby. Palace (13th) are tough to break down at Selhurst Park. West Ham (17th) are fighting for every point but might find it hard to score here.
-
-### 11. Brighton vs Chelsea (Mid-week)
-*   **Prediction:** 2-2
-*   **Reasoning:** Both teams playing their second game of the round. Brighton (9th) are strong at home, while Chelsea (6th) have the quality to hit on the break. Expect an entertaining, high-scoring draw.
-
-### 12. Bournemouth vs Leeds (Mid-week)
+### 6. Bournemouth vs Manchester United
 *   **Prediction:** 1-1
-*   **Reasoning:** Two teams in good spirits. Bournemouth (11th) are the form team, but Leeds (15th) are fighting hard to stay clear of the drop zone. A hard-fought draw.
+*   **Reasoning:** Bournemouth (11th) are very capable at home. United (6th) have been inconsistent away from home all season.
 
-### 13. Burnley vs Man City (Mid-week)
-*   **Prediction:** 0-3
-*   **Reasoning:** Regardless of the Arsenal result, City (2nd) will be focused on clinical efficiency against a struggling Burnley (19th). Their depth should allow them to rotate and still win comfortably.
+### 7. Liverpool vs Crystal Palace
+*   **Prediction:** 3-0
+*   **Reasoning:** Liverpool (3rd) cannot afford any slips in the title race. Palace (17th) are struggling near the bottom.
+
+### 8. West Ham vs Fulham
+*   **Prediction:** 2-1
+*   **Reasoning:** A London derby between two mid-table sides. West Ham (7th) have the slight edge at home against Fulham (12th).
+
+### 9. Arsenal vs Aston Villa
+*   **Prediction:** 2-1
+*   **Reasoning:** The most high-stakes game of the weekend. Arsenal (2nd) need the win for the title, while Villa (4th) are defending their Top 4 spot. Expect a narrow home win.
+
+### 10. Chelsea vs Everton
+*   **Prediction:** 2-0
+*   **Reasoning:** Chelsea (12th) have shown signs of improvement. Everton (15th) are still looking over their shoulders at the relegation zone.

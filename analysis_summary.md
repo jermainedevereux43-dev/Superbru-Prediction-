@@ -1,34 +1,26 @@
 # Premier League 2025/2026 Season Analysis (as of April 14, 2026)
 
 ## Current Standings (Top 6 and Bottom 3)
-1. **Arsenal**: 70 pts (32 games played)
-2. **Manchester City**: 64 pts (31 games played)
-3. **Manchester United**: 55 pts (32 games played)
-4. **Aston Villa**: 55 pts (32 games played)
-5. **Liverpool**: 52 pts (32 games played)
-6. **Chelsea**: 48 pts (32 games played)
+1. **Manchester City**: 74 pts (31 games played)
+2. **Arsenal**: 74 pts (32 games played)
+3. **Liverpool**: 71 pts (32 games played)
+4. **Aston Villa**: 62 pts (32 games played)
+5. **Newcastle**: 60 pts (31 games played)
+6. **Manchester United**: 54 pts (31 games played)
 ---
-18. **Tottenham Hotspur**: 30 pts (32 games played)
-19. **Burnley**: 20 pts (32 games played)
-20. **Wolverhampton Wanderers**: 17 pts (32 games played)
+18. **Burnley**: 23 pts (31 games played)
+19. **Luton Town**: 22 pts (32 games played)
+20. **Sheffield United**: 16 pts (31 games played)
 
-## Recent Form (Rounds 30-32)
+## Superbru Pool Standings: SB Soccer Gurus 25/26
+*   **1st**: King Roy (277.0 pts)
+*   **2nd**: BigMoneyJabs (273.0 pts)
+*   **3rd (You)**: jimmo motto (271.5 pts)
 
-### Title Race:
-- **Arsenal**: Won against Everton (2-0), but suffered a shock home defeat to Bournemouth (1-2) in Round 32. Their lead is under pressure.
-- **Manchester City**: Drew with West Ham (1-1) but bounced back with a dominant 3-0 win away at Chelsea. They have a game in hand and play Arsenal next in a potential title-decider.
-
-### Champions League Race (3rd-5th):
-- **Manchester United**: Mixed results (W v Villa, D v Bournemouth, L v Leeds). Currently 3rd on goal difference.
-- **Aston Villa**: Also on 55 points. Solid win against West Ham but held by Forest.
-- **Liverpool**: Struggling for consistency. Drew with Spurs, lost to Brighton, and beat Fulham. They are 3 points behind the Top 4.
-
-### Relegation Battle:
-- **Tottenham Hotspur**: In freefall. 18th place. They haven't won in their last three games (D 1-1 v Liverpool, L 0-3 v Forest, L 0-1 v Sunderland). They are 3 points behind West Ham (17th).
-- **Burnley & Wolves**: Both look destined for the Championship, sitting on 20 and 17 points respectively.
+**Gap to Leader**: 5.5 points.
 
 ## Key Trends
-- **Arsenal's vulnerability**: The loss to Bournemouth suggests nerves are setting in at the top.
-- **Man City's momentum**: The 3-0 win at Chelsea signals they are hitting their peak at the right time.
-- **Tottenham's crisis**: One of the "Big Six" is in genuine danger of relegation, facing a massive psychological battle.
-- **Mid-table stability**: Teams like Brentford (7th) and Everton (8th) are overperforming and safe.
+- **Title Race**: Manchester City and Arsenal are neck-and-neck at the top, but City has a game in hand. Liverpool is just three points behind.
+- **Top 4 Race**: Aston Villa has a 2-point lead over Newcastle for 4th, with Newcastle having a game in hand.
+- **Relegation**: Sheffield United is adrift. Luton and Burnley are fighting to catch Crystal Palace (17th, 27 pts) and Nottingham Forest (16th, 29 pts).
+- **Pool Performance**: You have moved up to 3rd place. A strong Round 33 could close the 5.5-point gap to 1st.
