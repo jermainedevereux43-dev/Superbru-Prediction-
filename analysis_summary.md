@@ -1,26 +1,25 @@
-# Premier League 2025/2026 Season Analysis (as of April 14, 2026)
+# Premier League 2025/2026 Season Analysis (April 2026)
 
-## Current Standings (Top 6 and Bottom 3)
-1. **Manchester City**: 74 pts (31 games played)
-2. **Arsenal**: 74 pts (32 games played)
-3. **Liverpool**: 71 pts (32 games played)
-4. **Aston Villa**: 62 pts (32 games played)
-5. **Newcastle**: 60 pts (31 games played)
-6. **Manchester United**: 54 pts (31 games played)
+## Current Table (Verified via Screenshots)
+1. **Manchester City**: 74 pts (31 GP)
+2. **Arsenal**: 74 pts (32 GP)
+3. **Liverpool**: 71 pts (32 GP)
+4. **Aston Villa**: 60 pts (32 GP)
+5. **Newcastle Utd**: 60 pts (31 GP)
+6. **Manchester Utd**: 49 pts (31 GP)
 ---
-18. **Burnley**: 23 pts (31 games played)
-19. **Luton Town**: 22 pts (32 games played)
-20. **Sheffield United**: 16 pts (31 games played)
+18. **Luton Town**: 25 pts (33 GP)
+19. **Burnley**: 19 pts (32 GP)
+20. **Sheffield Utd**: 16 pts (31 GP)
 
-## Superbru Pool Standings: SB Soccer Gurus 25/26
+*Note: The title race is extremely tight between City and Arsenal, with City holding a game in hand. Newcastle and Villa are locked in a battle for the final Champions League spot.*
+
+## Superbru Pool: SB Soccer Gurus 25/26
 *   **1st**: King Roy (277.0 pts)
 *   **2nd**: BigMoneyJabs (273.0 pts)
 *   **3rd (You)**: jimmo motto (271.5 pts)
 
-**Gap to Leader**: 5.5 points.
+**Target**: You are currently **5.5 points** behind the leader. With 10 fixtures in Round 33, this gap is very bridgeable with 2-3 "Exact" score predictions.
 
-## Key Trends
-- **Title Race**: Manchester City and Arsenal are neck-and-neck at the top, but City has a game in hand. Liverpool is just three points behind.
-- **Top 4 Race**: Aston Villa has a 2-point lead over Newcastle for 4th, with Newcastle having a game in hand.
-- **Relegation**: Sheffield United is adrift. Luton and Burnley are fighting to catch Crystal Palace (17th, 27 pts) and Nottingham Forest (16th, 29 pts).
-- **Pool Performance**: You have moved up to 3rd place. A strong Round 33 could close the 5.5-point gap to 1st.
+## Contextual Note
+The fixtures for Round 33 (e.g., Man City vs Luton, Arsenal vs Villa) mirror those of the historic 2023/24 season but are taking place within the 2026 simulation environment.
